@@ -7,7 +7,7 @@ import { Reveal } from '../components/Reveal';
 
 export default function DestinationsPage() {
   useEffect(() => {
-    document.title = 'Destinations | Lalitha Tours';
+    document.title = 'Destinations | La.Litha Tours';
   }, []);
 
   return (

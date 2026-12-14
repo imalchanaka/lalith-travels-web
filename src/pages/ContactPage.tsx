@@ -32,7 +32,7 @@ export default function ContactPage() {
   const [note, setNote] = useState('');
 
   useEffect(() => {
-    document.title = 'Contact | Lalitha Tours';
+    document.title = 'Contact | La.Litha Tours';
   }, []);
 
   useEffect(() => {

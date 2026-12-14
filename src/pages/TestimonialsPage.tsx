@@ -7,7 +7,7 @@ import { Reveal } from '../components/Reveal';
 
 export default function TestimonialsPage() {
   useEffect(() => {
-    document.title = 'Testimonials | Lalitha Tours';
+    document.title = 'Testimonials | La.Litha Tours';
   }, []);
 
   return (

@@ -13,7 +13,7 @@ export default function Footer() {
               <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-ocean-700 text-white">
                 <Compass className="h-6 w-6" />
               </span>
-              <span className="font-display text-xl font-semibold text-white">Lalitha Tours</span>
+              <span className="font-display text-xl font-semibold text-white">La.Litha Tours</span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed">
               A family-run Sri Lankan tour operator crafting private, tailor-made journeys across

@@ -1,5 +1,5 @@
 export const CONTACT = {
-  name: 'Lalitha Tours',
+  name: 'La.Litha Tours',
   phone: '0717477721',
   phoneDisplay: '071 747 7721',
   phoneIntl: '+94717477721',
@@ -120,7 +120,7 @@ export const TOURS: TourPackage[] = [
     slug: 'budget-explorer',
     name: 'Budget Sri Lanka Explorer',
     duration: '7 Days / 6 Nights',
-    price: 'US$799',
+    price: 'US$799 Upwards',
     priceBasis: 'per person · 4 travellers · twin or double share',
     route: 'Negombo → Sigiriya → Kandy → Ella → Mirissa → Galle → Colombo Airport',
     overnights: 'Negombo 1 · Sigiriya 1 · Kandy 1 · Ella 2 · Mirissa 1',
@@ -180,7 +180,7 @@ export const TOURS: TourPackage[] = [
     slug: 'highland-wildlife',
     name: 'Highland & Wildlife Escape',
     duration: '7 Days / 6 Nights',
-    price: 'US$799',
+    price: 'US$799 Upwards',
     priceBasis: 'per person · 4 travellers · twin or double share',
     route: 'Colombo Airport → Kitulgala → Nuwara Eliya → Ella → Udawalawe → Galle → Colombo Airport',
     overnights: 'Kitulgala 1 · Nuwara Eliya 1 · Ella 2 · Udawalawe 1 · Galle / Unawatuna 1',
@@ -248,7 +248,7 @@ export const TOURS: TourPackage[] = [
     slug: 'ultimate-explorer',
     name: 'Ultimate Sri Lanka Explorer',
     duration: '14 Days / 13 Nights',
-    price: 'US$1,495',
+    price: 'US$1,495 Upwards',
     priceBasis: 'per person · 4 travellers · twin or double share',
     route: 'Negombo → Sigiriya → Kandy → Nuwara Eliya → Ella → Udawalawe → Mirissa → Galle → Colombo → Airport',
     overnights:
@@ -349,7 +349,7 @@ export const TOURS: TourPackage[] = [
     slug: 'wild-island',
     name: 'Wild Island Adventure',
     duration: '14 Days / 13 Nights',
-    price: 'US$1,499',
+    price: 'US$1,499 Upwards',
     priceBasis: 'per person · 4 travellers · twin or double share',
     route:
       'Negombo → Anuradhapura → Trincomalee → Pasikudah → Arugam Bay → Ella → Udawalawe → Tangalle → Mirissa → Galle → Airport',
@@ -452,7 +452,7 @@ export const TOURS: TourPackage[] = [
     slug: 'highlights',
     name: 'Sri Lanka Highlights',
     duration: '5 Days / 4 Nights',
-    price: 'US$599',
+    price: 'US$799 Upwards',
     priceBasis: 'per person · 4 travellers · twin or double share',
     route: 'Colombo Airport → Kandy → Nuwara Eliya → Ella → Colombo Airport',
     overnights: 'Kandy 1 · Nuwara Eliya 1 · Ella 2',
@@ -502,7 +502,7 @@ export const TOURS: TourPackage[] = [
     slug: 'complete-discovery',
     name: 'Complete Sri Lanka Discovery',
     duration: '12 Days / 11 Nights',
-    price: 'US$1,299',
+    price: 'US$1,299 Upwards  ',
     priceBasis: 'per person · 4 travellers · twin or double share',
     route: 'Negombo → Sigiriya → Kandy → Nuwara Eliya → Ella → Udawalawe → Mirissa → Galle → Colombo Airport',
     overnights: 'Negombo 1 · Sigiriya 2 · Kandy 2 · Nuwara Eliya 1 · Ella 2 · Udawalawe 1 · Mirissa 1 · Galle 1',
@@ -621,7 +621,7 @@ function enquiryFooter(details?: EnquiryDetails) {
 export function bookingMessage(tour?: TourPackage, details?: EnquiryDetails) {
   if (!tour) {
     return [
-      '🌴 *Hello Lalitha Tours*',
+      '🌴 *Hello La.Litha Tours*',
       '',
       'I would like to plan a trip to Sri Lanka.',
       'Could you share what is possible, and a quote when you can?',
@@ -631,12 +631,12 @@ export function bookingMessage(tour?: TourPackage, details?: EnquiryDetails) {
   }
 
   return [
-    '🌴 *Lalitha Tours*',
+    '🌴 *La.Litha Tours*',
     '_Package enquiry_',
     'Hello! I would like to book this tour.',
     field('📦', 'Package', tour.name),
     field('🗓️', 'Duration', tour.duration),
-    field('💵', 'Listed price', `${tour.price} per person\n_${tour.priceBasis}_`),
+    field('💵', 'Starting price', `${tour.price} per person\n_${tour.priceBasis}_`),
     enquiryFooter(details),
     'Please confirm availability. Thank you!',
   ].join('\n\n');
@@ -698,7 +698,7 @@ export function customTripMessage(request: CustomTripRequest, details?: EnquiryD
   const baseName = findTour(request.base)?.name;
   const note = (details ? details.note : request.wishes)?.trim() || '';
   return [
-    '🌴 *Lalitha Tours*',
+    '🌴 *La.Litha Tours*',
     '_Custom trip_',
     'Hello! Please design this journey with us.',
     '*There is no fixed price.* Please calculate the cost and any other charges in this chat.',

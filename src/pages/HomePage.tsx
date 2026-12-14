@@ -17,7 +17,7 @@ const HERO_IMAGE =
 
 export default function HomePage() {
   useEffect(() => {
-    document.title = 'Lalitha Tours | Discover Sri Lanka';
+    document.title = 'La.Litha Tours | Discover Sri Lanka';
   }, []);
 
   return (
@@ -159,7 +159,7 @@ export default function HomePage() {
               <p className="text-xs font-bold uppercase tracking-[0.25em] text-spice-400">Packages</p>
               <h2 className="mt-3 font-display text-4xl font-semibold text-white">Start with a favourite route</h2>
               <p className="mt-4 text-white/65">
-                Open a package to read the full day-by-day plan, then book it from the contact page.
+                Prices start from US$799 upwards, per person. Open a package for the full day-by-day plan, then book it from the contact page.
               </p>
             </div>
             <Link

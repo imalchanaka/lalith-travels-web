@@ -38,7 +38,7 @@ export default function WhyUs() {
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="text-xs font-bold uppercase tracking-[0.25em] text-spice-600">
-            Why Lalitha Tours
+            Why La.Litha Tours
           </span>
           <h2 className="mt-4 font-display text-4xl font-semibold text-ocean-950 sm:text-5xl">
             Small details, unforgettable journeys

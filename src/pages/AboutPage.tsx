@@ -18,13 +18,13 @@ const POINTS = [
 
 export default function AboutPage() {
   useEffect(() => {
-    document.title = 'About | Lalitha Tours';
+    document.title = 'About | La.Litha Tours';
   }, []);
 
   return (
     <>
       <PageHero
-        eyebrow="About Lalitha Tours"
+        eyebrow="About La.Litha Tours"
         title="A family company that still answers the phone"
         text="Fifteen years of private journeys across Sri Lanka, planned by people who live here and travel these roads every week."
         image="https://images.pexels.com/photos/322437/pexels-photo-322437.jpeg?auto=compress&cs=tinysrgb&w=1800"
@@ -56,7 +56,7 @@ export default function AboutPage() {
                 Travel Sri Lanka with someone who knows the side roads
               </h2>
               <p className="mt-6 text-lg leading-relaxed text-night/70">
-                Lalitha Tours began as a family welcome for friends of friends. The work is still
+                La.Litha Tours began as a family welcome for friends of friends. The work is still
                 the same: a private vehicle, a driver who explains the place you are passing, and
                 an itinerary that can change when you fall in love with a town and want another night.
               </p>

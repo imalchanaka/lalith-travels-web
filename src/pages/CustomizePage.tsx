@@ -28,7 +28,7 @@ export default function CustomizePage() {
   const [wishes, setWishes] = useState('');
 
   useEffect(() => {
-    document.title = 'Customize your trip | Lalitha Tours';
+    document.title = 'Customize your trip | La.Litha Tours';
   }, []);
 
   const startingTour = useMemo(() => TOURS.find((tour) => tour.slug === base), [base]);
@@ -88,7 +88,7 @@ export default function CustomizePage() {
             </label>
             {startingTour && (
               <p className="mt-2 text-sm text-night/55">
-                {startingTour.name} is only a starting idea. Its listed price of {startingTour.price} does
+                {startingTour.name} is only a starting idea. Its starting price of {startingTour.price} does
                 not apply once you change the trip.
               </p>
             )}

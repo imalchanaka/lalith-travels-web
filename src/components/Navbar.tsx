@@ -41,7 +41,7 @@ export default function Navbar() {
               solid ? 'text-ocean-900' : 'text-white'
             }`}
           >
-            Lalitha Tours
+            La.Litha Tours
           </span>
         </Link>
 
