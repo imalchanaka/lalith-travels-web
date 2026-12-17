@@ -35,7 +35,7 @@ export default function ToursPage() {
       <PageHero
         eyebrow="Tour packages"
         title="Choose a route, then read the days below"
-        text="Six private-vehicle journeys. Every package shows a starting price, from US$799 upwards, per person for four travellers sharing. Open a package for the route and the day-by-day plan."
+        text="Six private-vehicle journeys. Every package shows a starting price, from US$699 upwards, per person for four travellers sharing. Open a package for the route and the day-by-day plan."
         image="https://images.pexels.com/photos/34927580/pexels-photo-34927580.jpeg?auto=compress&cs=tinysrgb&w=1800"
         imageAlt="Coastal Sri Lanka"
       />
